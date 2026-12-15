@@ -1,0 +1,15 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.env
+*.jks
+*.keystore
+google-services.json
+firebase_options.dart
+
+# APK and Android build files
+*.apk
+*.aab
+/android/
+/.gradle/
